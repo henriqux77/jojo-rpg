@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="../css/mestre.css">
+<div class="container">
+
+    <h1>𝕻𝖆𝖎𝖓𝖊𝖑 𝖉𝖔 𝕸𝖊𝖘𝖙𝖗𝖊</h1>
+    
+    <div class="menu-mestre">
+    
+    <button onclick="criarNPC()">
+    Criar NPC
+    </button>
+    
+    <button onclick="criarInimigo()">
+    Criar Inimigo
+    </button>
+    
+    <button onclick="iniciarCombate()">
+    Iniciar Combate
+    </button>
+    
+    </div>
+    
+    <hr>
+    
+    <h2>Jogadores</h2>
+    
+    <div id="listaJogadores">
+    Carregando...
+    </div>
+    
+    <hr>
+    
+    <h2>NPCs</h2>
+    
+    <div id="listaNPCs">
+    Nenhum NPC
+    </div>
+    
+    <hr>
+    
+    <h2>Inimigos</h2>
+    
+    <div id="listaInimigos">
+    Nenhum inimigo
+    </div>
+    
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../supabase.js"></script>
+<script src="../js/mestre.js"></script>
+
+</body>
+</html>

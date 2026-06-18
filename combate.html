@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Combate</title>
+
+<link rel="stylesheet" href="../css/combate.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>COMBATE</h1>
+
+<div class="painel-jogador">
+
+<h2 id="nomeJogador">
+Jogador
+</h2>
+
+<h3 id="nomeStand">
+Stand
+</h3>
+
+<p id="status">
+Status: Normal
+</p>
+
+</div>
+
+<div class="barra-container">
+
+<h3>HP</h3>
+
+<div class="barra">
+
+<div
+id="barraHP"
+class="barra-hp">
+</div>
+
+</div>
+
+<p id="textoHP">
+100 / 100
+</p>
+
+</div>
+
+<div class="barra-container">
+
+<h3>Energia</h3>
+
+<div class="barra">
+
+<div
+id="barraEnergia"
+class="barra-energia">
+</div>
+
+</div>
+
+<p id="textoEnergia">
+100 / 100
+</p>
+
+</div>
+
+<hr>
+
+<h2>Golpes</h2>
+
+<div id="listaGolpes">
+
+Carregando...
+
+</div>
+
+<hr>
+
+<h2>Habilidades</h2>
+
+<div id="listaHabilidades">
+
+Carregando...
+
+</div>
+
+<hr>
+
+<h2>Combos</h2>
+
+<div id="listaCombos">
+
+Carregando...
+
+</div>
+
+<button onclick="voltar()">
+Voltar
+</button>
+
+</div>
+
+<div id="efeitoTela"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../supabase.js"></script>
+<script src="../js/combate.js"></script>
+
+</body>
+</html>
