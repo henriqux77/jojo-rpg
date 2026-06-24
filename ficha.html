@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ficha do Personagem</title>
+
+<link rel="stylesheet" href="../css/mestre.css">
+
+</head>
+<body>
+
+<h1 id="nomeJogador">
+Carregando...
+</h1>
+
+<hr>
+
+<h2>Dados Básicos</h2>
+
+<input
+id="nomePersonagem"
+placeholder="Nome do Personagem">
+
+<br><br>
+
+<input
+id="ocupacao"
+placeholder="Ocupação">
+
+<br><br>
+
+<input
+id="tipoPersonagem"
+placeholder="Tipo de Personagem">
+
+<hr>
+
+<h2>Experiência</h2>
+
+<input
+id="xp"
+type="number"
+placeholder="XP">
+
+<input
+id="pp"
+type="number"
+placeholder="PP">
+
+<input
+id="ps"
+type="number"
+placeholder="PS">
+
+<hr>
+
+<h2>Atributos</h2>
+
+<input
+id="forca"
+type="number"
+placeholder="Força">
+
+<input
+id="destreza"
+type="number"
+placeholder="Destreza">
+
+<input
+id="constituicao"
+type="number"
+placeholder="Constituição">
+
+<input
+id="inteligencia"
+type="number"
+placeholder="Inteligência">
+
+<input
+id="sabedoria"
+type="number"
+placeholder="Sabedoria">
+
+<input
+id="carisma"
+type="number"
+placeholder="Carisma">
+
+<hr>
+
+<h2>Vida</h2>
+
+<input
+id="vidaAtual"
+type="number"
+placeholder="Vida Atual">
+
+<input
+id="vidaMaxima"
+type="number"
+placeholder="Vida Máxima">
+
+<hr>
+
+<h2>Energia</h2>
+
+<input
+id="energiaAtual"
+type="number"
+placeholder="Energia Atual">
+
+<input
+id="energiaMaxima"
+type="number"
+placeholder="Energia Máxima">
+
+<hr>
+
+<button onclick="salvarFicha()">
+Salvar Ficha
+</button>
+
+<button onclick="voltar()">
+Voltar
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../supabase.js"></script>
+<script src="../js/ficha.js"></script>
+
+</body>
+</html>

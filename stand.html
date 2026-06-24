@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Stand</title>
+
+<link rel="stylesheet" href="../css/stand.css">
+
+</head>
+
+<body>
+
+<div class="stand-bg"></div>
+
+<div class="container">
+
+<h1 id="nomeJogador">
+Stand
+</h1>
+
+<div class="card">
+
+<h2>Informações Gerais</h2>
+
+<input id="nomeStand" placeholder="Nome do Stand">
+
+<input id="usuario" placeholder="Usuário do Stand">
+
+<input id="tipoStand" placeholder="Tipo">
+
+<input id="imagem" placeholder="URL da imagem">
+
+<textarea id="descricao"
+placeholder="Descrição"></textarea>
+
+<textarea id="historia"
+placeholder="História"></textarea>
+
+</div>
+
+<div class="card">
+
+<h2>Habilidades</h2>
+
+<textarea id="habilidade"
+placeholder="Habilidade Principal"></textarea>
+
+<textarea id="habilidadeSecundaria"
+placeholder="Habilidade Secundária"></textarea>
+
+<textarea id="fraqueza"
+placeholder="Fraqueza"></textarea>
+
+</div>
+
+<div class="card">
+
+<h2>Golpes</h2>
+
+<input id="golpe1" placeholder="Golpe 1">
+
+<input id="golpe2" placeholder="Golpe 2">
+
+<input id="golpe3" placeholder="Golpe 3">
+
+<textarea id="comboEspecial"
+placeholder="Combo Especial"></textarea>
+
+<input id="grito"
+placeholder="ORA ORA ORA">
+</div>
+
+<div class="card">
+
+<h2>Atributos</h2>
+
+<label>Poder</label>
+<select id="poder">
+<option>A</option>
+<option>B</option>
+<option>C</option>
+<option>D</option>
+<option>E</option>
+</select>
+
+<label>Velocidade</label>
+<select id="velocidade">
+<option>A</option>
+<option>B</option>
+<option>C</option>
+<option>D</option>
+<option>E</option>
+</select>
+
+<label>Alcance</label>
+<select id="alcance">
+<option>A</option>
+<option>B</option>
+<option>C</option>
+<option>D</option>
+<option>E</option>
+</select>
+
+<label>Durabilidade</label>
+<select id="durabilidade">
+<option>A</option>
+<option>B</option>
+<option>C</option>
+<option>D</option>
+<option>E</option>
+</select>
+
+<label>Precisão</label>
+<select id="precisao">
+<option>A</option>
+<option>B</option>
+<option>C</option>
+<option>D</option>
+<option>E</option>
+</select>
+
+<label>Potencial</label>
+<select id="potencial">
+<option>A</option>
+<option>B</option>
+<option>C</option>
+<option>D</option>
+<option>E</option>
+</select>
+
+</div>
+
+<div class="card">
+    <h2>Status do Stand</h2>
+        
+    <canvas
+    id="graficoStand"
+    width="500"
+    height="500">
+    </canvas>
+    
+<button onclick="salvarStand()">
+Salvar Stand
+</button>
+
+<button onclick="usarStand()">
+USAR STAND
+</button>
+
+<button onclick="voltar()">
+Voltar
+</button>
+
+</div>
+
+<div id="efeitoStand"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../supabase.js"></script>
+<script src="../js/stand.js"></script>
+
+</body>
+</html>
